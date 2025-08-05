@@ -1,4 +1,4 @@
-## Hi there 👋
+stop using fancy fonts or low contrast color i cant read your rentries/strawpages/githubs/etc
 
 <!--
 **nightshade-field/nightshade-field** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
